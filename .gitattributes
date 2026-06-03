@@ -1,0 +1,2 @@
+# Enforce LF line endings for shell scripts to prevent errors in Vercel/Linux environments
+vercel-build.sh text eol=lf

@@ -1,0 +1,145 @@
+name: pointofu_flutter
+description: "Story of Us"
+publish_to: 'none'
+version: 1.0.2+4
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  confetti: ^0.8.0
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  go_router: ^17.0.1
+  intl: ^0.20.2
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  flutter_map_marker_cluster: ^1.3.6
+  geolocator: ^11.0.0
+  http: ^1.1.0
+  supabase_flutter: ^2.6.0
+  flutter_dotenv: ^6.0.0
+  connectivity_plus: ^7.0.0
+  cloudflare_turnstile: ^3.6.2
+  flutter_riverpod: ^3.2.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+  meta_seo: ^3.0.9
+  shimmer: ^3.0.0
+  profanity_filter: ^2.0.0
+  flutter_map_location_marker: ^8.1.0
+  cupertino_icons: ^1.0.9
+  share_plus: ^10.1.0
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/web_favicon.png
+  android_12:
+    image: assets/images/web_favicon.png
+    color: "#ffffff"
+  web: false
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/web_favicon.png"
+  web:
+    generate: true
+    image_path: "assets/images/web_favicon.png"
+    favicon_config:
+      generate: true
+      image_path: "assets/images/web_favicon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - .env
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/Inter-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/Inter-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Inter-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Inter-Black.ttf
+          weight: 900
+        - asset: assets/fonts/Inter-ThinItalic.ttf
+          weight: 100
+          style: italic
+        - asset: assets/fonts/Inter-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: assets/fonts/Inter-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/Inter-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/Inter-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Inter-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/Inter-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/Inter-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/Inter-BlackItalic.ttf
+          weight: 900
+          style: italic
+
+    - family: Cormorant Garamond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond-Light.ttf
+          weight: 300
+        - asset: assets/fonts/CormorantGaramond-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/CormorantGaramond-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/CormorantGaramond-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/CormorantGaramond-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/CormorantGaramond-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/CormorantGaramond-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/CormorantGaramond-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/CormorantGaramond-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/CormorantGaramond-BoldItalic.ttf
+          weight: 700
+          style: italic

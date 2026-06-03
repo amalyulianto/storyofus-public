@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Story of Us — A location-based emotional storytelling archive.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Story of Us">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Story of Us</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body {
+      touch-action: none;
+      overflow: hidden;
+    }
+  </style>
+  <script>
+    // Prevent browser-level page zoom/scroll for events our Dart handler owns:
+    //   • ctrlKey+wheel  → trackpad pinch-to-zoom
+    //   • large deltaY or line-mode → mouse scroll wheel (used for map zoom)
+    // Regular trackpad smooth-scroll (small deltaY, no ctrlKey) is left alone
+    // so flutter_map can still handle two-finger pan.
+    document.addEventListener('wheel', function(e) {
+      const isMouse = e.deltaMode !== 0 || Math.abs(e.deltaY) >= 40;
+      if (e.ctrlKey || isMouse) e.preventDefault();
+    }, { passive: false });
+  </script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
